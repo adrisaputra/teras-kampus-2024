@@ -317,7 +317,6 @@ class WebController extends Controller
     public function total_cart()
     {
         
-        // $selling_master = SellingMaster::where('status','CART')->where('user_id',Auth::user()->id)->latest()->first();
         $cart = Cart::where('user_id',Auth::user()->id)->get();
         $total = 0;
         foreach($cart as $v){

@@ -75,7 +75,7 @@ Route::get('/login', [LoginController::class, 'index']);
 Route::post('/login', [LoginController::class, 'authenticate']);
 Route::post('/logout', [LoginController::class, 'logout']);
 
-Route::middleware(['operator'])->group(function () {
+Route::middleware(['administrator'])->group(function () {
     
     Route::get('/dashboard', [HomeController::class, 'index']);
     
